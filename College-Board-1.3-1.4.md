@@ -1,6 +1,6 @@
 ## College Board 1.3.1 Video Notes
 * How is a program developed?
-  * Programs are developed with a specific function in mind
+ * Programs are developed with a specific function in mind
 * Developers follow specific steps and follow through with them
 * Sometimes development can be more exploratory
 * Developers start investigating the problem/purpose and reflect

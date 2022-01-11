@@ -1,4 +1,3 @@
-# College Board 1.1-1.2 Video Notes
 
 ## 1.1.1 Video Notes:
 Facebook: effective collaboration produces a computing innovation that reflects the diversity of talents and perspectives of those who designed it

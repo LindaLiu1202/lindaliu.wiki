@@ -1,18 +1,18 @@
 ## College Board 1.3.1 Video Notes
 * How is a program developed?
- * Programs are developed with a specific function in mind
-* Developers follow specific steps and follow through with them
-* Sometimes development can be more exploratory
-* Developers start investigating the problem/purpose and reflect
-* Investigation is important (surveys, user testing, interviews, direct observations)
-* Developers: determine the requirements of the program, understand the constraints, and understand the user concerns and interests
-* After initial investigation and reflection: 
-* Developers design the program by: brainstorm, storyboard the program, plan user experience, lay out user interface, organize into modules, develop testing strategy
+  * Programs are developed with a specific function in mind
+  * Developers follow specific steps and follow through with them
+    * Sometimes development can be more exploratory
+  * Developers start investigating the problem/purpose and reflect
+    * Investigation is important (surveys, user testing, interviews, direct observations)
+    * Developers: determine the requirements of the program, understand the constraints, and understand the user concerns and interests
+  * After initial investigation and reflection: 
+    * Developers design the program by: brainstorm, storyboard the program, plan user experience, lay out user interface, organize into modules, develop testing strategy
 * Developers decide program requirements that list user interactions and describe how a program should behave
 * Program specifications outline all program requirements
 * Developers create a prototype of the program
-* Incremental process frequently used by developers so that they can work in small increments then test
-* Testing occurs at micro and macro levels, at every step of the development
+  * Incremental process frequently used by developers so that they can work in small increments then test
+  * Testing occurs at micro and macro levels, at every step of the development
 
 ## College Board 1.3.2 Video Notes
 * Program development is rarely a solo endeavor

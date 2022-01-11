@@ -1,4 +1,4 @@
-College Board 1.3.1 Video Notes
+## College Board 1.3.1 Video Notes
 How is a program developed?
 Programs are developed with a specific function in mind
 Developers follow specific steps and follow through with them
@@ -14,7 +14,7 @@ Developers create a prototype of the program
 Incremental process frequently used by developers so that they can work in small increments then test
 Testing occurs at micro and macro levels, at every step of the development
 
-College Board 1.3.2 Video Notes
+## College Board 1.3.2 Video Notes
 Program development is rarely a solo endeavor
 Usually developed by teams of people
 individuals/teams work on different functional components
@@ -32,7 +32,7 @@ Any code segments, procedures, algorithms, are considered intellectual property 
 The program documentation should include the author’s name and the source of any code segment being used
 This portion of the documentation may resemble a bibliography or a works cited page in a research paper
 
-College Board 1.3.3 Video Notes
+## College Board 1.3.3 Video Notes
 Programmers create something called program documentation in order to:
 Describe the overall program
 List program specifications
@@ -55,7 +55,7 @@ Text languages:
 Python: #comments appear on lines that follow the pound symbol
 Java: //comments appear on single line after the double forward slashes
 
-College Board 1.4.1 Video Notes
+## College Board 1.4.1 Video Notes
 Programmers are constantly running into errors when they program
 In fact, its an explanation that errors are a part of the programming process
 Proficient programmers can identify errors as one of the following types:
@@ -81,7 +81,8 @@ May result from: dividing by zero, inappropriately entered data type
 Overflow error
 When a program is required to perform a calculation that’s outside of defined value range
 Due to memory allocation constraints that programming languages require, certain values are too big to calculate and/or display
-Video 1.4.2
+
+## College Board 1.4.2 Video Notes
 The easiest error to correct is usually the syntax error
 Most integrated development environments display information when there is a syntax error
 This information usually directs the programmer to the line in the program where the error occurred
@@ -99,7 +100,7 @@ A programmer would use this strategy to help find and fix an error
 Once the error is corrected, the extra output statements are usually removed
 This has a similar effect as hand tracing, but allows the computer to do more of the work
 
-College Board 1.4.3 Video Notes
+## College Board 1.4.3 Video Notes
 When do we start testing a program?
 Programs start testing on the onset of development
 Or start thinking of testing

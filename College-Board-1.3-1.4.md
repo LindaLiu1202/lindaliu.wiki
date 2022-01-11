@@ -92,23 +92,25 @@
   * Using test cases is the first strategy programmers use to find logical errors
 
 * Hand tracing can be most useful with iteration
-* Hand tracing is simply writing out the values of the variables within the loop as it iterates to determine if the outcome is correct
-* Can be useful for small code segments and loops that iterate a small number of times
-* Larger code segments or loops might require a debugging program
+  * Hand tracing is simply writing out the values of the variables within the loop as it iterates to determine if the outcome is correct
+  * Can be useful for small code segments and loops that iterate a small number of times
+  * Larger code segments or loops might require a debugging program
 * Hand tracing shows us that the algorithm was actually just displaying the last time a number was less than the number after if in a list
 * A programmer would use this strategy to help find and fix an error
 * Once the error is corrected, the extra output statements are usually removed
 * This has a similar effect as hand tracing, but allows the computer to do more of the work
 
 ## College Board 1.4.3 Video Notes
-When do we start testing a program?
-* Programs start testing on the onset of development or start thinking of testing as soon as they know the specifications, they wonder how they know program is running
-Specification Influence Testing:
-* Recall program specifications list 
-* Programmers need to define the inputs to determine whether/whether not specifications were met
-* Ex: algorithm designed to find minimum in a list
-How does this influence program development?
-* Once inputs/outputs are determined, the programmers test
-* After testing, programmers refine to better the results
-* Continue this process until they have the users test
-* Once again refine and then release
+* When do we start testing a program?
+  * Programs start testing on the onset of development 
+    * Or start thinking of testing 
+    * As soon as they know the specifications, they wonder how they know program is running
+* Specification Influence Testing:
+  * Recall program specifications list 
+  * Programmers need to define the inputs to determine whether/whether not specifications were met
+  * Ex: algorithm designed to find minimum in a list
+* How does this influence program development?
+  * Once inputs/outputs are determined, the programmers test
+  * After testing, programmers refine to better the results
+  * Continue this process until they have the users test
+  * Once again refine and then release

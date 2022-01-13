@@ -18,7 +18,9 @@ RANDOM a, b
 * Each result is equally likely to occur. For example, RANDOM(1, 3) could return 1, 2, or 3.
 * Using random number generation in a program means each execution may produce a different result.
 * We can use the results from randomization to program simulations.
-<br>
+
+***
+
 * RANDOM a, b generates a number from a to b inclusive.
 * Each result from the randomization is equally likely to occur.
 * Using random number generation in a program means each execution may produce a different result.

@@ -8,6 +8,11 @@
   * Sometimes these can even be used in a way that may have a harmful impact on society, the economy, or culture
   * It’s not possible for a programmer to be able to tell the future and all the ways something could go wrong
   * The more people rapidly and constantly using an app or innovation, the more chance that there is for it to go wrong or veer off the intended purpose
+* Quiz Corrections:
+  * Q2 Benefit of storing user data: From the perspective of the application’s developers, which of the following is most likely to be a benefit of storing all user data in a database?
+  * Answer I chose: C The developers can reduce the amount of data storage required to support the application.
+  * Correct Answer: A The developers can analyze the data to make improvements to the application based on user behavior.
+  * Reason: Storing user data will increase the amount of data storage needed, which is likely to increase the data storage requirements. By storing user data, the developers can use machine learning and data mining and thereby make improvements based on the users’ needs.
 
 ## 5.2 Digital Divide
 * Internet access varies between socioeconomic, geographic, and demographic characteristics, as well as between countries

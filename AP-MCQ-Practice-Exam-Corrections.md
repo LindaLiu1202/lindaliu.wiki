@@ -40,7 +40,9 @@ Which of the following changes is needed for the program to work as intended
 **Q25 Result of iteration statements**
 * Question: In the following procedure, the parameter n is an integer greater than 2.
 The figure presents a block of code that consists of 7 lines. Throughout the code there are nested blocks of code, as follows.
+
 [Begin Block] Line 1: PROCEDURE compute [begin block] n [end block] [Begin Block] Line 2: [begin block] result ← 1 [end block] Line 3: [begin block] j ← 2 [end block] [Begin Block] Line 4: REPEAT UNTIL [begin block] j ˃ 2 [end block] [Begin Block] Line 5: [begin block] result ← result + j [end block] Line 6: [begin block] j ← j + 1 [end block] [End Block] [End Block] Line 7: [begin block] RETURN [begin block] result [end block] [end block] [End Block] [End Block]
+
 Which of the following best describes the value returned by the procedure?
 * Answer I chose: B The procedure returns the value of 2 * n.
 * Correct Answer: D The procedure returns the sum of the integers from 1 to n.

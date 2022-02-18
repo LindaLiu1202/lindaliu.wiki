@@ -1,4 +1,7 @@
 ## AP MCQ Practice Exam Corrections
+
+Score: 60 out of 70
+
 **Q9 Digital representation of audio signal**
 * Question: Which of the following best explains how an analog audio signal is typically represented by a computer?
 * Answer I chose: An analog audio signal is measured as input parameters to a program or procedure. The inputs are represented at the lowest level as a collection of variables.

@@ -20,6 +20,6 @@ Feature ideas: random BLACKPINK fact generator, display BLACKPINK's top YouTube 
 
 
 ## Code Commits
-[BLACKPINK Quiz html, js, css files(including features: random fact generator, mv display, different background buttons)](https://github.com/samayass/flask_portfolio/commit/8a6449dc3bf1ef47e4489c412af7e0ff20a4b2cd) <br>
-[Add BLACKPINK Quiz to main and navbar](https://github.com/samayass/flask_portfolio/commit/0ae3c1b1d01c6cd3a52a01338614db67488c07f6)
+* [BLACKPINK Quiz html, js, css files(including features: random fact generator, mv display, different background buttons)](https://github.com/samayass/flask_portfolio/commit/8a6449dc3bf1ef47e4489c412af7e0ff20a4b2cd) <br>
+* [Add BLACKPINK Quiz to main and navbar](https://github.com/samayass/flask_portfolio/commit/0ae3c1b1d01c6cd3a52a01338614db67488c07f6)
 

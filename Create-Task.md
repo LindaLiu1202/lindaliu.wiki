@@ -9,7 +9,7 @@ Complex interactive quiz game called "Which BLACKPINK Member Are You?" that can 
 Feature ideas: random BLACKPINK fact generator, display BLACKPINK's top YouTube mvs, changeable backgrounds using buttons <br> 
 
 [Link to Quiz](http://127.0.0.1:5000/quiz1/) <br>
-[Link to Video](https://drive.google.com/drive/u/1/search?q=create%20task%20video)
+[Link to Video](https://drive.google.com/file/d/1Xfp15B5-ZlGGc_erR21kA9IIkjmJ2DQT/view)
 
 ## Requirements
 | Requirements       |  Implementation |

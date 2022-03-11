@@ -14,6 +14,11 @@
   * Correct Answer: A The developers can analyze the data to make improvements to the application based on user behavior.
   * Reason: Storing user data will increase the amount of data storage needed, which is likely to increase the data storage requirements. By storing user data, the developers can use machine learning and data mining and thereby make improvements based on the users’ needs.
 
+### GitHub pages action
+1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
+Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
+
+
 ## 5.2 Digital Divide
 * Internet access varies between socioeconomic, geographic, and demographic characteristics, as well as between countries
   * Socioeconomic - how much money comes into the household per year 
@@ -37,6 +42,8 @@
   * Providing free or low-cost computing devices to low-income individuals
   * Providing networks and infrastructure to people in remote areas
 
-### GitHub pages action
-1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
-Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
+### GitHub pages action -- Digital Empowerment
+* How does someone empower themself in a digital world?
+* How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte HS.
+* Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
+

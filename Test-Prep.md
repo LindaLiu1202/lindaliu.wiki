@@ -16,7 +16,10 @@
 
 ### GitHub pages action
 1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
-Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
+  * Beneficial effects: information can pass quickly through the internet, more sources online which you can search/find information online easily, bring more conveniences to our lives
+  * Harmful effects: wrong information/rumors can be spread quickly also, false information are hard to remove, hard to distinguish false information from the internet.
+2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
+  * It's true how video games and social media impact people chemically. But however, although playing video games and social media generate dopamine and bring us pleasure, but if we spent too much time on these stuff, it will be harmful to our mental health and body since wasting too much time on using phones/computers will eventually make us feel guilty and regret afterwards but still being addicted. Watching videos make me happy, but if I spent the time that I was suppose to use to do my homework on watching videos, I will have to stay up late and be regretful. This is not helping me with being successful in High School and is distracting me and bringing me trouble on my personal study.
 
 
 ## 5.2 Digital Divide
@@ -43,7 +46,10 @@ Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impa
   * Providing networks and infrastructure to people in remote areas
 
 ### GitHub pages action -- Digital Empowerment
-* How does someone empower themself in a digital world?
+* How does someone empower themselves in a digital world?
+  * First, he needs access to the digital world, which can be using a phone or a computer, and also needs to learn.
 * How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte HS.
+  * We can collaborate and cooperate together. Sharing ideas and thoughts, offering feedbacks and improvements, and encouraging one another.
 * Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
+  * No because people can always find ways to access the website or information that they want. When on Del Norte wifi, there are certain websites that was blocked from the students, but students can find other ways, such as using a vpn, hotspot, phone, etc. to access these websites. However, I am not one of the students who do that and I am sure not everyone do that, so at least these barriers is not totaling useless.
 

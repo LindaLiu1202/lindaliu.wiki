@@ -42,16 +42,13 @@ GitHub Pages Actions. Break out into Study Groups of 2 or 3
 ## 5.4 Crowdsourcing
 * Use public to gather data 
   * Example, covid statistics api
-* Still have to do some analytics to see if the data is accurate or not. 
-* All information is biased, even with crowdsourcing. 
+* Crowdsourcing provides the ability to obtain shared information, share information, and participate in distributed computing.
+* The more you crowdsource, the more you reach beyond your own community, the more you will reduce Computer Bias. 
+* Crowdsourcing provides the ability to obtain shared information, share information, and participate in distributed computing.
+* All information is biased, even with crowdsourcing. Still have to do some analytics to see if the data is accurate or not. 
 * Wikipedia - has everything that we think of, it's not comprehensive, not intended to give us deep study
   * Britannica and Wikipedia, which is more bias? Britannica because less people work on it.
-* Kaggle: courses in visualizations/TensorFlow/AI/machine learning, competitions (cash prizes, swag, props), and notebooks (code, data, notes)
-* Google Public Datasets: free for the 1st terabyte, all-in-one package that uses BigQuery
-* Data.gov: US government data, agriculture, energy, water, health
-* Your local government: keeps accountability, helps find solutions/trends in the local area
-* Distributed Computing: donate spare computing power to help calculations
-  * BOINC (University of California, Berkeley) has a variety of projects (math, astrophysics, climate)
+
 * Innovations made possible with crowdsourcing
   * Spotify
     * Collaborative playlists, algorithm, metadata write-in
@@ -59,3 +56,18 @@ GitHub Pages Actions. Break out into Study Groups of 2 or 3
     * Kickstarter, IndieGoGo
   * Blockchain
     * Cryptocurrency, other tokens - concert tickets
+
+Evidence of Crowdsourcing
+* Wikipedia has a ton of information from crowdsourcing, see [Wikipedia definition on crowdsourcing](https://en.wikipedia.org/wiki/Crowdsourcing). It can have inaccuracies, but when it does it often is corrected through a self-policing community. Reviews and many authors have made this, according to many, better than "official" information.
+* Crypto currency and associated block chain. All exchanges of money are validated at least 3-times by independent miners. If there is a flaw in the independent calculations the process is checked and performed again. Innovation of crypto crowdsourcing has impact on how governments think about currency. Additionally, block chain algorithms are being considered for many other crowdsourcing most private data (ie medical records).
+* COVID data, it is easy to recognize areas that are contributing and not contributing. This data has impacted all our lives and decision we make on attending public events, flying on planes, or wearing masks. The community of data and analysts will spawn many new ways of thinking about data that impacts lives.
+
+Obtaining Data via Crowdsourcing
+* We have all experienced Crowdsourcing by using external data through API's, namely RapidAPI. This data has influenced how we code and shown possibilities in obtaining and analyzing data.
+* Additionally, we have all participated in code Crowdsourcing by using GitHub. Many of you have forked from the Teacher repository, or exchanged code with fellow students. Not only can we analyze GitHub code, but we can obtain profiles and history about the persons coding history. The Teacher presenting these videos recommends Kaggle for code and science exploration. Then of course, once we have an idea what to "Learn", the avenue of crowdsource youtube or google searched articles make the word our Teacher.
+
+### GitHub pages actions
+* CompSci has 150 principles students. Describe a crowdsource idea and how you might initiate it in our environment?
+  * We have a place for reviews. How do students think about this class? Where can the class improve on? Advices? etc.
+* What about Del Norte crowdsourcing? Could your final project be better with crowdsourcing?
+  * 

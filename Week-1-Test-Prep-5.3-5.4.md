@@ -40,6 +40,12 @@ GitHub Pages Actions. Break out into Study Groups of 2 or 3
     * I should improve the algorithm that's used for recognizing different faces. Have more testers that are different ethnicities to test this computer.
 
 ## 5.4 Crowdsourcing
+* Use public to gather data 
+  * Example, covid statistics api
+* Still have to do some analytics to see if the data is accurate or not. 
+* All information is biased, even with crowdsourcing. 
+* Wikipedia - has everything that we think of, it's not comprehensive, not intended to give us deep study
+  * Britannica and Wikipedia, which is more bias? Britannica because less people work on it.
 * Kaggle: courses in visualizations/TensorFlow/AI/machine learning, competitions (cash prizes, swag, props), and notebooks (code, data, notes)
 * Google Public Datasets: free for the 1st terabyte, all-in-one package that uses BigQuery
 * Data.gov: US government data, agriculture, energy, water, health

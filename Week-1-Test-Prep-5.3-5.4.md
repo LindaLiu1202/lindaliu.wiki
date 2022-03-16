@@ -36,7 +36,7 @@ GitHub Pages Actions. Break out into Study Groups of 2 or 3
   * Should it be corrected?
     * Yes, it should definitely be corrected as soon as possible so that all customer, not matter the skin color, can have a better user experience.
   * What would you or should you do to produce a better outcome?
-    * I should improve the algorithm that's used for recognizing faces.
+    * I should improve the algorithm that's used for recognizing different faces. Have more testers that are different ethnicities to test this computer.
 
 ## 5.4 Crowdsourcing
 * Kaggle: courses in visualizations/TensorFlow/AI/machine learning, competitions (cash prizes, swag, props), and notebooks (code, data, notes)

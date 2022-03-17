@@ -49,13 +49,17 @@ GitHub Pages Actions. Break out into Study Groups of 2 or 3
 * Wikipedia - has everything that we think of, it's not comprehensive, not intended to give us deep study
   * Britannica and Wikipedia, which is more bias? Britannica because less people work on it.
 
-* Innovations made possible with crowdsourcing
-  * Spotify
-    * Collaborative playlists, algorithm, metadata write-in
-  * Crowdfunding
-    * Kickstarter, IndieGoGo
-  * Blockchain
-    * Cryptocurrency, other tokens - concert tickets
+* * Widespread access to information and public data facilitates the identification of problems, development of solutions, and dissemination of results.
+* Science has been affected by using distributed and “citizen science” to solve scientific problems.
+* Citizen science is scientific research conducted in whole or part by distributed individuals, many of whom may not be scientists, who contribute relevant data to research using their own computing devices.
+* Crowdsourcing is the practice of obtaining input or information from a large number of people via the internet.
+* Human capabilities can be enhanced by collaboration via computing.
+* Crowdsourcing offers new models for collaboration, such as connecting businesses or social causes with funding.Widespread access to information and public data facilitates the identification of problems, development of solutions, and dissemination of results.
+* Science has been affected by using distributed and “citizen science” to solve scientific problems.
+* Citizen science is scientific research conducted in whole or part by distributed individuals, many of whom may not be scientists, who contribute relevant data to research using their own computing devices.
+* Crowdsourcing is the practice of obtaining input or information from a large number of people via the internet.
+* Human capabilities can be enhanced by collaboration via computing.
+* Crowdsourcing offers new models for collaboration, such as connecting businesses or social causes with funding.
 
 Evidence of Crowdsourcing
 * Wikipedia has a ton of information from crowdsourcing, see [Wikipedia definition on crowdsourcing](https://en.wikipedia.org/wiki/Crowdsourcing). It can have inaccuracies, but when it does it often is corrected through a self-policing community. Reviews and many authors have made this, according to many, better than "official" information.
@@ -68,6 +72,6 @@ Obtaining Data via Crowdsourcing
 
 ### GitHub pages actions
 * CompSci has 150 principles students. Describe a crowdsource idea and how you might initiate it in our environment?
-  * We have a place for reviews. How do students think about this class? Where can the class improve on? Advices? etc.
+  * We have a place for reviews. How do students think about this class? Rating? Where can the class improve on? Advices? etc.
 * What about Del Norte crowdsourcing? Could your final project be better with crowdsourcing?
-  * 
+  * Yes, since our final project is to make a new version of the Career Technical Education website, we need to include lots of information and statistics from lots of people.

@@ -32,13 +32,11 @@ A certain programming language uses 4-bit binary sequences to represent nonnegat
 
 **Q41 Clothing store sales information** 
 ![Screenshot (324)](https://user-images.githubusercontent.com/89223976/164794788-85d97494-2c71-4f88-aaab-21bae4220366.png)
-
 - My Answer: B - The method of payment that was used in the greatest number of transactions during the 7-day period can be determined by sorting the data by the method of payment, then adding the number of items purchased for each type of payment method, and then finding the maximum sum.
 - Correct answer: D - The total number of items purchased on a given date can be determined by searching the data for all transactions that occurred on the given date and then adding the number of items purchased for each matching transaction.
 - Explanation: 
 
-<br>
-**Q47 Comparing smartphone and reading data in a graph **
+**Q47 Comparing smartphone and reading data in a graph**
 ![Screenshot (323)](https://user-images.githubusercontent.com/89223976/164794136-b2a11605-ac52-4558-9915-5f7b2d01264c.png) <br>
 - My Answer: B - Participants who read more were generally less likely to say they are interested in the application.
 - Correct answer: A - Participants who read more were generally more likely to say they are interested in the application.

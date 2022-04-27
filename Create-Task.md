@@ -1,7 +1,7 @@
 ## Ideas
 Complex interactive quiz game called "Which BLACKPINK Member Are You?" that can be implemented into the Break Time portion of our website and contains multiple features which expresses creativity. There is a total of 4 questions that contains 4 different options. A numerical value (1, 2, 3 or 4) will be assigned to each of the options, and different ranges of ending point values will correspond to different BLACKPINK members.
 
-Feature ideas: random BLACKPINK fact generator, display BLACKPINK's top YouTube mvs, changeable backgrounds using buttons <br> 
+Feature: card hover interaction in homepage, pause and play music buttons, return to main animated buttons, BLACKPINK/Greek Goddess image changing buttons, random BLACKPINK fact generator <br> 
 
 ### [Link to Runtime](http://127.0.0.1:5000/quiz1/) <br>
 

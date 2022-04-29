@@ -13,11 +13,6 @@ We have two unique and exciting personality quizzes that you can take to learn m
 | Algorithm Implementation|  There will be an algorithm that tallies up the users’ answers to the quiz and determines which member their personality is the most like. A numerical value will be assigned to each of the options, and different ranges of ending point values will correspond to different BLACKPINK members.    |
 
 
-## Code Commits
-* [BLACKPINK Quiz html, js, css files(including features: random fact generator, mv display, different background buttons)](https://github.com/samayass/flask_portfolio/commit/8a6449dc3bf1ef47e4489c412af7e0ff20a4b2cd) <br>
-* [Add BLACKPINK Quiz to main and navbar](https://github.com/samayass/flask_portfolio/commit/0ae3c1b1d01c6cd3a52a01338614db67488c07f6)
-
-
 ## Written Response Questions - BLACKPINK Quiz
 | Number | Question| Answer|
 | ----     |    ----   |    ----     |

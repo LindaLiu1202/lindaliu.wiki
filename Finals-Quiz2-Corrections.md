@@ -1,4 +1,4 @@
-**Score: 45/30**
+**Score: 45/50**
 
 **Q6 Adding numbers in 4-bit representation** <br>
 A certain programming language uses 4-bit binary sequences to represent nonnegative integers. For example, the binary sequence 0101 represents the corresponding decimal value 5. Using this programming language, a programmer attempts to add the decimal values 14 and 15 and assign the sum to the variable total. Which of the following best describes the result of this operation? <br>
